@@ -10,7 +10,7 @@ CHANNELS = ["@et5_m"]
 PAYOUT_CHANNEL = "@et5_m"  # የPayout ቻናል (እዚህ ጋር የርስዎን ቻናል ያስገቡ)
 ADMIN_ID = 7435977089
 ADMIN_USERNAME = "@Jolinton2"  # የርሶ ዩዘርናም (ለ Promotion)
-REFERRAL_BONUS = 3.00
+REFERRAL_BONUS = 4.00
 MIN_WITHDRAW = 30.00
 # ---------------------
 
